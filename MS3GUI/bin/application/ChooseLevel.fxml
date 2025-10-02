@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="545.0" prefWidth="676.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.GameStartController">
+   <children>
+      <ImageView fitHeight="545.0" fitWidth="676.0" pickOnBounds="true">
+         <image>
+            <Image url="@images%20(1).jpg" />
+         </image>
+      </ImageView>
+      <Button layoutX="296.0" layoutY="144.0" mnemonicParsing="false" onAction="#ChooselvlEasy" text="Easy" textFill="#912424">
+         <font>
+            <Font size="26.0" />
+         </font>
+      </Button>
+      <Button layoutX="290.0" layoutY="332.0" mnemonicParsing="false" onAction="#ChooselvlHard" text="Hard" textFill="#d90c0c">
+         <font>
+            <Font name="Book Antiqua" size="26.0" />
+         </font>
+      </Button>
+      <Label alignment="TOP_CENTER" layoutX="116.0" layoutY="46.0" prefHeight="68.0" prefWidth="445.0" text="Choose Level" textAlignment="CENTER" textFill="#b32c2c">
+         <font>
+            <Font name="Book Antiqua" size="37.0" />
+         </font>
+      </Label>
+      <Label layoutX="290.0" layoutY="199.0" prefHeight="22.0" prefWidth="115.0" text="3 Lanes" textFill="#a10e0e">
+         <font>
+            <Font name="Calibri Bold Italic" size="31.0" />
+         </font>
+      </Label>
+      <Label layoutX="293.0" layoutY="383.0" text="5 Lanes" textFill="#f60606">
+         <font>
+            <Font name="Calibri Bold Italic" size="29.0" />
+         </font>
+      </Label>
+      <Button layoutX="32.0" layoutY="482.0" mnemonicParsing="false" onAction="#ChooselvlBack" text="Back" textFill="#941111">
+         <font>
+            <Font name="Book Antiqua" size="21.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>

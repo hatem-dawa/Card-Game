@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.MenuButton?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.shape.Polygon?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="547.0" prefWidth="677.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.EasyLevelController">
+   <children>
+      <ImageView fitHeight="547.0" fitWidth="682.0" pickOnBounds="true">
+         <image>
+            <Image url="@BG.jpg" />
+         </image>
+      </ImageView>
+      <Label layoutX="148.0" layoutY="16.0" text="Score" textFill="#0db549">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font></Label>
+      <Label layoutX="277.0" layoutY="15.0" text="Turn" textFill="#fbfb0f">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font></Label>
+      <Label layoutX="353.0" layoutY="15.0" prefHeight="17.0" prefWidth="57.0" text="Phase" textFill="#f22602">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font></Label>
+      <Text fx:id="scoretext" fill="#27d40c" layoutX="146.0" layoutY="48.0" strokeType="OUTSIDE" strokeWidth="0.0" text="0" textAlignment="CENTER" wrappingWidth="34.66666666666674">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font></Text>
+      <Text fx:id="phasetext" fill="#eb0b0b" layoutX="326.0" layoutY="49.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Early" textAlignment="CENTER" wrappingWidth="83.33333333333326">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font></Text>
+      <Text fx:id="turntext" fill="#ebff0e" layoutX="278.0" layoutY="49.0" strokeType="OUTSIDE" strokeWidth="0.0" text="1" wrappingWidth="22.13671875">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font></Text>
+      <GridPane fx:id="lanesGridPane" layoutX="80.0" layoutY="65.0" prefHeight="461.0" prefWidth="600.0">
+        <columnConstraints>
+          <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+          <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+        </columnConstraints>
+        <rowConstraints>
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+        </rowConstraints>
+         <children>
+            <Polygon fx:id="l1" fill="#99bfe0" points="56.666664123535156, 28.000001907348633, 9.5367431640625E-6, 85.66666412353516, 0.0, -60.0" stroke="#380606" strokeType="INSIDE" />
+            <Polygon fx:id="l2" fill="#a6c5e0" points="56.666664123535156, 28.000001907348633, 9.5367431640625E-6, 81.99999237060547, 0.0, -60.0" stroke="#380606" strokeType="INSIDE" GridPane.rowIndex="1" />
+            <Polygon fx:id="l3" fill="#afcae2" points="56.666664123535156, 28.000001907348633, 9.5367431640625E-6, 94.00003814697266, 0.0, -60.0" stroke="#380606" strokeType="INSIDE" GridPane.rowIndex="2" />
+            <Text fx:id="WeaponsL1" strokeType="OUTSIDE" strokeWidth="0.0" wrappingWidth="56.6666641235351">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+            </Text>
+            <Text fx:id="WeaponsL2" layoutX="10.0" layoutY="92.0" strokeType="OUTSIDE" strokeWidth="0.0" wrappingWidth="56.6666641235351" GridPane.rowIndex="1">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+            </Text>
+            <Text fx:id="WeaponsL3" layoutX="10.0" layoutY="246.0" strokeType="OUTSIDE" strokeWidth="0.0" wrappingWidth="56.6666641235351" GridPane.rowIndex="2">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+            </Text>
+         </children>
+      </GridPane>
+      <Button fx:id="startgamebutton" layoutX="31.0" layoutY="40.0" mnemonicParsing="false" onAction="#StartGameClicked" onMouseClicked="#Startdisappear" text="Start Game" textFill="#d90b0b">
+         <font>
+            <Font name="Bell MT Bold" size="14.0" />
+         </font>
+      </Button>
+      <Text fill="#d22020" layoutX="3.0" layoutY="131.0" strokeType="OUTSIDE" strokeWidth="0.0" text="DL" textAlignment="CENTER">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Text>
+      <Text fill="#d22020" layoutX="3.0" layoutY="280.0" strokeType="OUTSIDE" strokeWidth="0.0" text="DL" textAlignment="CENTER">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Text>
+      <Text fill="#d22020" layoutX="3.0" layoutY="426.0" strokeType="OUTSIDE" strokeWidth="0.0" text="DL" textAlignment="CENTER">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Text>
+      <Text fx:id="Dll1" fill="#d22020" layoutX="3.0" layoutY="156.0" strokeType="OUTSIDE" strokeWidth="0.0" text="0" textAlignment="CENTER">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Text>
+      <Text fx:id="Dll2" fill="#d22020" layoutX="3.0" layoutY="306.0" strokeType="OUTSIDE" strokeWidth="0.0" text="0" textAlignment="CENTER">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Text>
+      <Text fx:id="Dll3" fill="#d22020" layoutX="3.0" layoutY="450.0" strokeType="OUTSIDE" strokeWidth="0.0" text="0" textAlignment="CENTER">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Text>
+      <Text fx:id="LL1" fill="#d00d0d" layoutX="3.0" layoutY="181.0" strokeType="OUTSIDE" strokeWidth="0.0" wrappingWidth="56.666664123535156">
+         <font>
+            <Font name="System Bold" size="23.0" />
+         </font>
+      </Text>
+      <Text fx:id="LL2" fill="#d00d0d" layoutX="-3.0" layoutY="349.0" strokeType="OUTSIDE" strokeWidth="0.0" wrappingWidth="56.666664123535156">
+         <font>
+            <Font name="System Bold" size="23.0" />
+         </font>
+      </Text>
+      <Text fx:id="LL3" fill="#d00d0d" layoutX="-3.0" layoutY="496.0" strokeType="OUTSIDE" strokeWidth="0.0" wrappingWidth="56.666664123535156">
+         <font>
+            <Font name="System Bold" size="23.0" />
+         </font>
+      </Text>
+      <Label fx:id="laneuphptext" alignment="TOP_LEFT" layoutX="2.0" layoutY="73.0" prefHeight="37.0" prefWidth="73.0" text="HP:" textAlignment="CENTER" textFill="#d71111">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+      </Label>
+      <Label fx:id="lanemidhptext" alignment="TOP_LEFT" layoutX="5.0" layoutY="218.0" prefHeight="44.0" prefWidth="73.0" text="HP:" textAlignment="CENTER" textFill="#d71111">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+      </Label>
+      <Label fx:id="lanedownhptext" alignment="TOP_LEFT" layoutX="5.0" layoutY="374.0" prefHeight="37.0" prefWidth="73.0" text="HP:" textAlignment="CENTER" textFill="#d71111">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+      </Label>
+      <Text fx:id="laneuprestext" fill="#00c8ff" layoutX="207.0" layoutY="51.0" strokeType="OUTSIDE" strokeWidth="0.0" text="750">
+         <font>
+            <Font name="System Bold" size="17.0" />
+         </font>
+      </Text>
+      <MenuButton fx:id="m" layoutX="19.0" layoutY="12.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="121.0" text="Shop" textFill="#eb7724">
+        <items>
+          <MenuItem mnemonicParsing="false" text="Action 1" />
+          <MenuItem mnemonicParsing="false" text="Action 2" />
+        </items>
+         <font>
+            <Font name="System Bold" size="11.0" />
+         </font>
+      </MenuButton>
+      <Text fill="#00c8ff" layoutX="211.0" layoutY="29.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Res">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+      </Text>
+      <ImageView fx:id="l1lr" fitHeight="131.0" fitWidth="607.0" layoutX="68.0" layoutY="81.0" pickOnBounds="true">
+         <image>
+            <Image url="@red.jpg" />
+         </image></ImageView>
+      <ImageView fx:id="l2lr" fitHeight="142.0" fitWidth="607.0" layoutX="70.0" layoutY="225.0" pickOnBounds="true">
+         <image>
+            <Image url="@red.jpg" />
+         </image></ImageView>
+      <ImageView fx:id="l3lr" fitHeight="146.0" fitWidth="607.0" layoutX="71.0" layoutY="379.0" pickOnBounds="true">
+         <image>
+            <Image url="@red.jpg" />
+         </image></ImageView>
+      <Text fx:id="GameOverTxt" fill="#482424" fontSmoothingType="LCD" layoutX="202.0" layoutY="276.0" strokeType="OUTSIDE" strokeWidth="0.0" wrappingWidth="415.47007751464844">
+         <font>
+            <Font name="Californian FB Bold" size="65.0" />
+         </font>
+      </Text>
+      <Button fx:id="pass2" layoutX="442.0" layoutY="13.0" mnemonicParsing="false" onAction="#PassButtonClicked" text="Pass" textFill="#619f51">
+         <font>
+            <Font name="System Bold Italic" size="10.0" />
+         </font>
+      </Button>
+      <Button fx:id="ExitLvlEasyy" layoutX="584.0" layoutY="12.0" mnemonicParsing="false" onAction="#ExitEasy" text="Exit to Menu" textFill="#e60909">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font></Button>
+      <Button fx:id="AIEasy" layoutX="495.0" layoutY="11.0" mnemonicParsing="false" onAction="#AIEasyClicked" prefHeight="30.0" prefWidth="73.0" text="AI Helper" textFill="#0e31e0">
+         <font>
+            <Font name="Dubai Bold" size="12.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>

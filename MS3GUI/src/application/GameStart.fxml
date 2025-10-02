@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="552.0" prefWidth="657.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.GameStartController">
+   <children>
+      <ImageView fitHeight="552.0" fitWidth="657.0" pickOnBounds="true">
+         <image>
+            <Image url="@a.jpg" />
+         </image>
+      </ImageView>
+      
+      <Label alignment="TOP_CENTER" prefHeight="96.0" prefWidth="657.0" text="Attack on Titan" textAlignment="CENTER" textFill="#550e06">
+         <font>
+            <Font name="Britannic Bold" size="40.0" />
+         </font>
+      </Label>
+      <Label layoutX="2.0" layoutY="508.0" prefHeight="39.0" prefWidth="271.0" text="Team 398" textFill="#ce3004">
+         <font>
+            <Font name="Century" size="24.0" />
+         </font>
+      </Label>
+      <Button layoutX="266.0" layoutY="99.0" mnemonicParsing="false" onAction="#StartClicked" style="-fx-background-color: black;" text="Start" textFill="#791212">
+         <font>
+            <Font name="Calibri" size="30.0" />
+         </font>
+      </Button>
+      <Button layoutX="242.0" layoutY="251.0" mnemonicParsing="false" onAction="#HowToPlayClicked" style="-fx-background-color: black;" text="How to Play" textFill="#771313">
+         <font>
+            <Font name="Calibri" size="28.0" />
+         </font>
+      </Button>
+      <Button layoutX="273.0" layoutY="410.0" mnemonicParsing="false" onAction="#ExitClicked" style="-fx-background-color: black;" text="Exit" textFill="#8d0e0e">
+         <font>
+            <Font name="Calibri" size="30.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>
